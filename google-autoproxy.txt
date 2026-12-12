@@ -59,6 +59,7 @@
 ||angulardart.org
 ||antigravity-unleash.goog
 ||antigravity.google
+||antigravity.google.com
 ||api.ai
 ||apigee.com
 ||app-ads-services.com
