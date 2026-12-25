@@ -47,10 +47,9 @@
 ||adwords-community.com
 ||adwords.com
 ||adwordsexpress.com
+||ai.dev
+||ai.google.dev
 ||ai.studio
-||aicode.googleapis.com
-||aida.googleapis.com
-||aisandbox-pa.googleapis.com
 ||aistudio.google.com
 ||analytics-alv.google.com
 ||android
@@ -246,13 +245,11 @@
 ||gateway.dev
 ||gbiz
 ||gcr.io
-||geller-pa.googleapis.com
 ||gemini.google
 ||gemini.google.com
 ||gemini.gstatic.com
 ||gemma.ai
 ||generativeai.google
-||generativelanguage.googleapis.com
 ||gerritcodereview.com
 ||get.app
 ||get.dev
@@ -589,7 +586,6 @@
 ||keytransparency.org
 ||labs.google
 ||labs.google.com
-||labstailwind.pa.googleapis.com
 ||lanternal.com
 ||like.com
 ||madewithcode.com
@@ -651,7 +647,6 @@
 ||polymerproject.org
 ||postini.com
 ||privacysandbox.com
-||proactivebackend-pa.googleapis.com
 ||projectara.com
 ||projectbaseline.com
 ||pub.dev
@@ -662,7 +657,6 @@
 ||registry.google
 ||revolv.com
 ||ridepenguin.com
-||robinfrontend-pa.googleapis.com
 ||run.app
 ||savethedate.foo
 ||saynow.com
